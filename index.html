@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abel Palacios · Portafolio</title>
+  <meta name="description" content="Portafolio de Abel Palacios: editor de video, creador de contenido, filmmaker y fotógrafo en Lima, Perú.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:wght@700&family=DM+Sans:wght@400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="b.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#inicio">Abel Palacios<span>.</span></a>
+    <nav aria-label="Secciones">
+      <a href="#reels">Reels</a>
+      <a href="#videos">Videos</a>
+      <a href="#fotografia">Fotos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a class="nav-boton" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada contenedor">
+      <p class="etiqueta">Portafolio 2026 · Lima, Perú</p>
+      <h1><span>Abel</span> <span class="acento">Palacios</span></h1>
+      <p class="roles">Editor de video / Creador de contenido / Filmmaker / Fotógrafo</p>
+      <div class="portada-medios">
+        <figure class="showreel">
+          <video id="showreel" src="media/videos/showreel.mp4" poster="media/posters/showreel.jpg" muted loop playsinline preload="metadata" aria-label="Showreel sin sonido"></video>
+          <button type="button" id="pausa">Pausar</button>
+          <figcaption>Showreel · 2026</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="franja" aria-hidden="true">
+      <div class="franja-pista">
+        <span>Reels ✦ Documental ✦ Eventos ✦ Bodas ✦ Tráilers ✦ Fotografía ✦ </span>
+        <span>Reels ✦ Documental ✦ Eventos ✦ Bodas ✦ Tráilers ✦ Fotografía ✦ </span>
+      </div>
+    </div>
+
+    <nav class="indice contenedor" aria-label="Índice">
+      <a href="#reels"><span>01</span>Reels<em>10 piezas</em></a>
+      <a href="#videos"><span>02</span>Videos<em>6 piezas</em></a>
+      <a href="#fotografia"><span>03</span>Fotos<em>9 piezas</em></a>
+    </nav>
+
+    <section id="reels" class="bloque">
+      <div class="contenedor">
+        <h2>Reels<span class="acento">.</span></h2>
+        <p class="bajada">Pasa el cursor para ver. Haz clic para escuchar.</p>
+        <div class="filtros" role="group" aria-label="Filtrar reels">
+          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="educacion" aria-pressed="false">Educación</button>
+          <button type="button" data-filtro="salud" aria-pressed="false">Salud</button>
+        </div>
+        <div class="rejilla-reels" id="rejilla-reels"></div>
+      </div>
+    </section>
+
+    <section id="videos" class="bloque panel">
+      <div class="contenedor">
+        <h2>Videos<span class="acento">.</span></h2>
+        <p class="bajada">Documental, eventos, tráilers y notas periodísticas.</p>
+        <div class="rejilla-videos" id="rejilla-videos"></div>
+      </div>
+    </section>
+
+    <section id="fotografia" class="bloque">
+      <div class="contenedor">
+        <h2>Fotos<span class="acento">.</span></h2>
+        <p class="bajada">Maternidad, familia y celebraciones.</p>
+        <div class="galeria" id="galeria"></div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="bloque panel">
+      <div class="contenedor">
+        <h2>Edito y también produzco<span class="acento">.</span></h2>
+        <div class="dos">
+          <div>
+            <p>Soy comunicador audiovisual en medios digitales, con 3 años de experiencia en reels, postproducción para programas en vivo y comunicación institucional.</p>
+            <p>Conozco la cámara, el switcher y la cabina. Por eso entiendo todo el proceso y me adapto rápido a cada formato y equipo.</p>
+            <h3>Herramientas</h3>
+            <ul class="chips"><li>Premiere Pro</li><li>CapCut Pro</li><li>Creative Cloud</li><li>OBS Studio</li><li>TriCaster</li></ul>
+            <h3>Formación</h3>
+            <p>Comunicación Audiovisual en Medios Digitales, Universidad Privada del Norte (2020 – 2024). Tercio superior.</p>
+          </div>
+          <ol class="experiencia">
+            <li><span>Jul. 2026 – Hoy</span><strong>Cámara de Comercio Exterior</strong>Editor audiovisual</li>
+            <li><span>Ene. – May. 2026</span><strong>CIIP Maestros</strong>Editor audiovisual</li>
+            <li><span>Mar. – Ago. 2025</span><strong>Nix Media</strong>Postproductor audiovisual</li>
+            <li><span>Jun. 2024 – Dic. 2025</span><strong>Dokters</strong>Editor de videos</li>
+            <li><span>Ene. – Oct. 2024</span><strong>Canal BHTV · «Todos a la 1»</strong>Asistente de producción</li>
+            <li><span>Ene. – Ago. 2023</span><strong>4D Esports</strong>Practicante de producción</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="bloque contacto">
+      <div class="contenedor">
+        <h2>¿Editamos algo juntos?</h2>
+        <p class="bajada">Escríbeme para un proyecto o una vacante.</p>
+        <div class="acciones">
+          <a class="boton" href="https://wa.me/51935621265" target="_blank" rel="noopener">WhatsApp 935 621 265</a>
+          <a class="boton linea" href="mailto:abelon.pv@gmail.com">abelon.pv@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="visor" aria-label="Foto ampliada">
+    <img alt="">
+    <div class="visor-controles">
+      <button type="button" data-paso="-1">Anterior</button>
+      <button type="button" data-cerrar>Cerrar</button>
+      <button type="button" data-paso="1">Siguiente</button>
+    </div>
+  </dialog>
+
+  <script src="b.js"></script>
+</body>
+</html>
