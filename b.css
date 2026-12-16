@@ -94,6 +94,44 @@ h3 { font-family: "Bricolage Grotesque", sans-serif; font-size: 22px; margin: 32
 .experiencia span { display: block; font: 12px "JetBrains Mono", monospace; text-transform: uppercase; color: var(--acento); }
 .experiencia strong { display: block; color: var(--hueso); font-size: 18px; font-weight: 500; }
 
+.nota-borrador { display: inline-block; margin-bottom: 24px; border: 1px dashed var(--acento); border-radius: 999px; padding: 4px 12px; font: 12px "JetBrains Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--acento); }
+.subtitulo { margin: 56px 0 8px; font-size: 28px; }
+h2 + .subtitulo { margin-top: 0; }
+.cartas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.cartas.cinco { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.carta { background: var(--panel); border: 1px solid var(--borde); border-radius: 8px; padding: 20px; }
+.carta:hover { border-color: var(--acento); }
+.carta h3 { margin: 20px 0 8px; font-size: 24px; line-height: 1.15; }
+.carta p { color: var(--arena); font-size: 15px; line-height: 1.5; }
+.carta.vacia { background: transparent; border-style: dashed; }
+.tipo { display: inline-block; border: 1px solid var(--borde); border-radius: 999px; padding: 4px 12px; color: var(--acento); font: 12px "JetBrains Mono", monospace; letter-spacing: 0.12em; text-transform: uppercase; }
+.flujo { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-bottom: 8px; }
+.flujo li { border-top: 2px solid var(--acento); padding-top: 12px; color: var(--arena); font-size: 15px; line-height: 1.5; }
+.flujo span { display: block; font: 12px "JetBrains Mono", monospace; color: var(--acento); }
+.flujo strong { display: block; color: var(--hueso); font-size: 18px; font-weight: 500; }
+.aparte { margin-top: 24px; color: var(--arena); }
+.herramientas-lista { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.herramientas-lista li { border: 1px solid var(--borde); border-radius: 999px; padding: 14px 28px; font: 700 clamp(20px, 2.6vw, 30px) "Bricolage Grotesque", sans-serif; letter-spacing: -0.01em; }
+.herramientas-lista li:hover { border-color: var(--acento); color: var(--acento); }
+
+.vistas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 24px; }
+.vistas .nota-borrador { margin: 0 8px 0 0; }
+.vistas button { font: 12px "JetBrains Mono", monospace; letter-spacing: 0.12em; text-transform: uppercase; background: transparent; color: var(--hueso); border: 1px solid var(--borde); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.vistas button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--fondo); }
+
+#herramientas { counter-reset: herr; }
+[data-vista="cuadricula"] .herramientas-lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.herramientas-lista .logo { display: block; width: 56px; height: 56px; border-radius: 14px; flex: none; }
+.herramientas-lista .logo-cam { display: grid; place-items: center; border: 1px solid var(--borde); background: var(--fondo); color: var(--acento); }
+.nivel { display: none; }
+[data-vista="cuadricula"] .nivel { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; }
+.nivel i { position: relative; display: block; height: 6px; border-radius: 999px; background: var(--borde); }
+.nivel i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--n) * 1%); border-radius: 999px; background: var(--acento); }
+.nivel b { font: 12px "JetBrains Mono", monospace; letter-spacing: 0.08em; font-weight: 400; color: var(--hueso); }
+.nivel.pendiente b { color: var(--arena); }
+[data-vista="cuadricula"] .herramientas-lista li { counter-increment: herr; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: 24px; min-height: 160px; border: 1px solid var(--borde); border-radius: 8px; background: var(--panel); padding: 20px; font-size: 22px; line-height: 1.15; }
+[data-vista="cuadricula"] .herramientas-lista li:hover { border-color: var(--acento); color: var(--hueso); }
+
 .contacto { background: var(--acento); color: var(--fondo); }
 .contacto .bajada { color: var(--fondo); }
 .contacto :focus-visible { outline-color: var(--fondo); }
@@ -106,6 +144,10 @@ h3 { font-family: "Bricolage Grotesque", sans-serif; font-size: 22px; margin: 32
 
 @media (max-width: 1000px) {
   .rejilla-reels { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cartas, .cartas.cinco { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  [data-vista="cuadricula"] .herramientas-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  [data-vista="cuadricula"] .herramientas-lista li { min-height: 120px; font-size: 18px; padding: 16px; }
+  .flujo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 720px) {
