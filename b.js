@@ -1,23 +1,23 @@
 // Para cambiar un título o quitar un video, edita estas listas.
 const reels = [
-  ['ingles', 'Programa integral de inglés', 'Cámara de Comercio Exterior', 'educacion'],
-  ['gotas-ojos', 'Las gotas en los ojos', 'Dra. Hurtado', 'salud'],
-  ['excel-199', 'Programa de Excel', 'Cámara de Comercio Exterior', 'educacion'],
-  ['tres-puntos', '3 puntos estratégicos', 'Dra. Pariona', 'salud'],
-  ['ia-360', 'Inteligencia artificial 360°', 'Cámara de Comercio Exterior', 'educacion'],
   ['fiorella-cayo', 'Con Fiorella Cayo', 'Cámara de Comercio Exterior', 'educacion'],
+  ['ingles', 'Programa integral de inglés', 'Cámara de Comercio Exterior', 'educacion'],
+  ['excel-199', 'Programa de Excel', 'Cámara de Comercio Exterior', 'educacion'],
+  ['ia-360', 'Inteligencia artificial 360°', 'Cámara de Comercio Exterior', 'educacion'],
+  ['vitiligo', 'Vitíligo', 'Dra. Tagle', 'salud'],
   ['embarazo-40', 'Embarazo después de los 40', 'Dr. Coello', 'salud'],
   ['excel-guion-3', 'Excel: una confesión', 'Cámara de Comercio Exterior', 'educacion'],
-  ['vitiligo', 'Vitíligo', 'Dra. Tagle', 'salud'],
+  ['gotas-ojos', 'Las gotas en los ojos', 'Dra. Hurtado', 'salud'],
   ['halloween', 'Especial de Halloween', 'Cámara de Comercio Exterior', 'educacion'],
+  ['tres-puntos', '3 puntos estratégicos', 'Dra. Pariona', 'salud'],
 ];
 
 const videos = [
   ['lenovo', 'Lenovo Esports Series powered by Intel', 'Evento'],
+  ['boda', 'Boda Katherine & Abraham', 'Boda'],
+  ['ballet', 'Entre puntas y sueños', 'Tráiler'],
   ['limites', 'Más allá de los límites', 'Tráiler'],
   ['ruisenor', 'El Ruiseñor', 'Microdocumental'],
-  ['boda', 'Boda Katherine & Abraham', 'Boda'],
-  ['ballet', 'Ballet', 'Tráiler'],
   ['feria', 'Feria gastronómica', 'Nota periodística'],
 ];
 
