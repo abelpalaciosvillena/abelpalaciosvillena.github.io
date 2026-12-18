@@ -122,6 +122,9 @@ h2 + .subtitulo { margin-top: 0; }
 #herramientas { counter-reset: herr; }
 [data-vista="cuadricula"] .herramientas-lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .herramientas-lista .logo { display: block; width: 56px; height: 56px; border-radius: 14px; flex: none; }
+.herramientas-lista .texto { display: grid; gap: 10px; justify-items: start; }
+.herramientas-lista .usos { display: flex; flex-wrap: wrap; gap: 6px; }
+.herramientas-lista .usos b { font: 400 11px "JetBrains Mono", monospace; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acento); border: 1px solid var(--borde); border-radius: 999px; padding: 3px 10px; }
 .herramientas-lista .logo-cam { display: grid; place-items: center; border: 1px solid var(--borde); background: var(--fondo); color: var(--acento); }
 .nivel { display: none; }
 [data-vista="cuadricula"] .nivel { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; }
